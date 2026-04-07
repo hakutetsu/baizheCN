@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サポート - 協同組合 コラボスポット</title>
+    <!-- Add Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="flex flex-col lg:flex-row min-h-screen bg-white">
+        <!-- Mobile Menu Button -->
+        <div class="lg:hidden fixed top-4 right-4 z-50">
+            <button id="menu-toggle" class="p-2 bg-white rounded-lg shadow-md">
+                <i class="fas fa-bars text-gray-800"></i>
+            </button>
+        </div>
+
+        <!-- Left Sidebar -->
+        <div id="sidebar" class="lg:fixed lg:w-64 lg:h-screen bg-white border-r border-gray-200 fixed w-64 h-full z-40 transform transition-transform duration-300 ease-in-out overflow-y-auto -translate-x-full lg:translate-x-0">
+            <div class="p-4">
+                <div class="flex justify-center mb-6">
+                    <a href="index.html">
+                        <img src="dist/images/common/logo1.png" alt="コラボスポット" class="w-full">
+                    </a>
+                </div>
+
+                <div class="space-y-4 border-t border-gray-200 pt-4">
+                    <div class="text-center font-bold">
+                        <p class="flex items-center justify-center gap-1">
+                            <span>TEL.</span>
+                            <img src="dist/images/common/dot.gif" alt="" class="w-[7px]">
+                            <span>0263-88-7533</span>
+                        </p>
+                        <p class="flex items-center justify-center gap-1">
+                            <span>FAX.</span>
+                            <img src="dist/images/common/dot.gif" alt="" class="w-[5px]">
+                            <span>0263-88-7534</span>
+                        </p>
+                    </div>
+                
+                    <nav class="space-y-2">
+                        <div class="block text-blue-600 font-bold p-3 border-b border-gray-200">
+                            <a href="contact.html">
+                                <img src="dist/images/left/inquiry1.gif" alt="お問い合わせ" class="w-full">
+                            </a>
+                        </div>
+
+                        <a href="about.html" class="block w-full text-gray-700 hover:text-blue-600 p-3 border-b border-gray-200 mt-8">
+                            <span class="flex items-center gap-2">
+                                <i class="fas fa-handshake text-blue-600"></i>
+                                組合について
+                            </span>
+                        </a>
+
+                        <a href="access.html" class="block w-full text-gray-700 hover:text-blue-600 p-3 border-b border-gray-200 mt-8">
+                            <span class="flex items-center gap-2">
+                                <i class="fas fa-map-marked-alt text-blue-600"></i>
+                                所在地マップ
+                            </span>
+                        </a>
+                        
+                    <div class="mt-8 pb-8">
+                        <h3 class="ml-8 font-bold text-base mb-4">公的機関関連リンク先</h3>
+                        <div class="space-y-3">
+                            <a href="https://www.jitco.or.jp/" target="_blank" rel="noopener noreferrer" class="block">
+                                <div class="w-2/3 mx-auto h-[16.67%]">
+                                    <img src="dist/images/left/jitco.gif" alt="JITCO" class="w-full h-full object-cover">
+                                </div>
+                            </a>
+                            <a href="http://www.otit.go.jp/" target="_blank" rel="noopener noreferrer" class="block">
+                                <div class="w-2/3 mx-auto h-[16.67%]">
+                                    <img src="dist/images/left/otit.gif" alt="OTIT" class="w-full h-full object-cover">
+                                </div>
+                            </a>
+                            <a href="http://www.immi-moj.go.jp/" target="_blank" rel="noopener noreferrer" class="block">
+                                <div class="w-2/3 mx-auto h-[16.67%]">
+                                    <img src="dist/images/left/isa.gif" alt="出入国在留管理庁" class="w-full h-full object-cover">
+                                </div>
+                            </a>
+                            <a href="http://www.anzen.mofa.go.jp/" target="_blank" rel="noopener noreferrer" class="block">
+                                <div class="w-2/3 mx-auto h-[16.67%]">
+                                    <img src="dist/images/left/mofa.gif" alt="外務省" class="w-full h-full object-cover">
+                                </div>
+                            </a>
+                            <a href="http://www.mhlw.go.jp/stf/shingi/other-syakai.html?tid=225506" target="_blank" rel="noopener noreferrer" class="block">
+                                <div class="w-2/3 mx-auto h-[16.67%]">
+                                    <img src="dist/images/left/mhlw.gif" alt="厚生労働省" class="w-full h-full object-cover">
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-1 lg:ml-64">
+            <!-- Support Page -->
+            <div class="page-content">
+                <a href="index.html" class="fixed left-4 top-24 z-50 flex items-center gap-2 bg-blue-custom text-white px-4 py-2 rounded-full shadow-lg hover:bg-green-custom transition-colors">
+                    <i class="fas fa-home"></i>
+                    <span class="hidden sm:inline">ホームに戻る</span>
+                </a>
+
+                <div class="md:ml-50 p-4 md:p-8">
+                    <div class="bg-white rounded-lg shadow-md">
+                        <div class="p-8">
+                            <!-- Main Title -->
+                            <h1 class="text-xl md:text-xl font-bold p-4 bg-green-custom text-white mb-8">
+                                組合（CCS登録支援機関）の特徴 ＆ 技能実習生(特定技能生)受入れの流れ
+                            </h1>
+                            
+                            <!-- Subtitle Section -->          
+                            <div class="text-center space-y-4 mb-8">
+                                <h2 class="text-xl font-bold">協同組合としての監理団体事業　＋　CCS登録支援機関のサポーターまで～！</h2>
+                                <h2 class="text-xl font-bold">お申込みから帰国するまでしっかりサポート～！</h2>
+                            </div>
+
+                            <div class="space-y-4 mb-8">
+                                <img src="dist/images/subb/support0.gif" alt="Support 0" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/support01.gif" alt="Support 01" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/support.gif" alt="Support" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/support2.gif" alt="Support 2" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/support3.gif" alt="Support 3" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/ttflow.gif" alt="Flow" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/ttflow1.gif" alt="Flow 1" class="w-[85%] mx-auto">
+                                <img src="dist/images/subb/ttflow2.gif" alt="Flow 2" class="w-[85%] mx-auto">
+                            </div>
+
+                            <div class="text-gray-700 space-y-2 mb-8">
+                                <p>※相手国での候補者面接を実施後、受入企業様への配属までは、余裕をみて約6ヶ月程度必要になります。</p>
+                                <p>※その他の質問はお気軽に担当者までご相談ください。お待ちしております。</p>
+                            </div>
+
+                            <h1 class="text-xl md:text-xl font-bold p-4 bg-green-custom text-white mb-8">
+                                外国人技能実習生よくある質問
+                            </h1>
+
+                            <div class="space-y-6">
+                                <div class="space-y-4">
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">実習生受入は国際貢献になるのですか？</h3>
+                                        <p>受け入れ自体が<span class="text-red-600">国際貢献</span>です。外国人実習制度における最大の目的は<span class="text-red-600">"発展途上の人材育成"</span>です。</p>
+                                    </div>
+
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">実習生を受け入れて良かったといわれることは何ですか？</h3>
+                                        <p>若く吸収力があり、やる気のある実習生が来ることによって、職場に良い意味での緊張感や活気が生まれます。</p>
+                                    </div>
+
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">実習生は日本語は話せるのですか？</h3>
+                                        <p><span class="text-red-600">日本語レベルは小学校低学年くらいです。</span>企業様に配属後は当組合が彼らが継続して日本語能力を伸ばせる環境づくりをしております。</p>
+                                    </div>
+
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">受入企業が注意べきことは？</h3>
+                                        <p>トラブルには、<span class="text-red-600">精神面では</span>、コミュニケーション不足からくる相互不信・甘やかしすぎ・厳しすぎ。<br/><span class="text-red-600">制度面では</span>不正行為 ・2年目以降の、労働基準法に反する行為（最低賃金割れなど）・社会保険への未加入 他。</p>
+                                    </div>
+
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">実習生のために準備する宿泊施設での注意点は？</h3>
+                                        <p><span class="text-red-600">宿泊施設として、生活をする上で必要となる空間と設備を用意しなければなりません。</span><br/>最初は自力で生活に必要な設備を用意するだけのお金を持っていません。そのため、洗濯機や冷蔵庫といった生活備品も用意していただく必要があります。</p>
+                                    </div>
+
+                                    <div class="border-b border-gray-200 pb-4">
+                                        <h3 class="font-bold mb-2 bg-orange-custom">何人まで受け入れ可能でしょうか？</h3>
+                                        <p>企業様の雇用されている社員の人数により、<span class="text-red-600">年間で受け入れ可能な最大人数枠が決められています。</span><br/>30人以下⇒3人、40人以下⇒4人、50人以下⇒5人、100人以下⇒6人、200人以下⇒10人、300人以下⇒15人と基本の人数枠が増えていきます。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="text-center bg-gray-800 text-white py-8">
+                <div class="max-w-6xl mx-auto px-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                        <div>
+                            <h4 class="font-bold mb-4">CS CENTER</h4>
+                            <p>0263-88-7533</p>
+                            <p class="text-sm">月~金 : 10:00 ～ 17:00</p>
+                            <p class="text-sm">(土日祭日はお休み)</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">COMPANY</h4>
+                            <p>協同組合 コラボスポット</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">ADDRESS</h4>
+                            <p class="text-sm">
+                                390-1242 長野県松本市和田4010-27
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold mb-4">CONTACT</h4>
+                            <p class="text-sm">
+                                0263-88-7533
+                            </p>
+                            <p class="text-sm">
+                                info@ccs2020.net
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
+                        <p>COPYRIGHT © 協同組合 コラボスポット. ALL RIGHTS RESERVED.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
